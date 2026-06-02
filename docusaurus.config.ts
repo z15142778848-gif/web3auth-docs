@@ -243,6 +243,13 @@ const config: Config = {
     ],
     path.resolve(__dirname, "plugins", "node-polyfills"),
     [
+      "@docusaurus/plugin-vercel-analytics",
+      {
+        debug: false,
+        mode: "auto",
+      },
+    ],
+    [
       "@docusaurus/plugin-client-redirects",
       {
         redirects: [
