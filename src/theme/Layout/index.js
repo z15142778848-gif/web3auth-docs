@@ -9,6 +9,7 @@ import Navbar from "@theme/Navbar";
 import Footer from "@theme/Footer";
 import LayoutProvider from "@theme/Layout/Provider";
 import ErrorPageContent from "@theme/ErrorPageContent";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import styles from "./styles.module.css";
 export default function Layout(props) {
   const {
@@ -40,6 +41,7 @@ export default function Layout(props) {
       </div>
 
       {!noFooter && <Footer />}
+      <SpeedInsights />
     </LayoutProvider>
   );
 }
